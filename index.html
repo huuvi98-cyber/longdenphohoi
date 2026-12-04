@@ -1,0 +1,1876 @@
+<!doctype html>
+<html lang="vi" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đèn lồng Phố Hội: Từ ký ức thương cảng đến đối thoại đương đại</title>
+    <meta
+      name="description"
+      content="Bài E-Magazine đặc biệt về hành trình di sản trăm năm của đèn lồng Hội An và bước chuyển mình đương đại trước thềm Lễ hội Đèn lồng Quốc tế Hội An lần thứ nhất (HAILAF 2026)."
+    />
+    <meta property="og:title" content="Đèn lồng Phố Hội: Từ ký ức thương cảng đến đối thoại đương đại" />
+    <meta
+      property="og:description"
+      content="Bài E-Magazine đặc biệt về hành trình di sản trăm năm của đèn lồng Hội An và bước chuyển mình đương đại trước thềm Lễ hội Đèn lồng Quốc tế Hội An lần thứ nhất (HAILAF 2026)."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="/assets/aistudio/Bia-long_den_pho_hoi_72ba4bd8.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Heritage Editorial Typography with Full Vietnamese Support -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              parchment: '#F7F1E3',
+              'parchment-deep': '#EFE5D1',
+              'parchment-warm': '#E6D8BC',
+              ink: '#1E1915',
+              'ink-muted': '#574C41',
+              timber: '#17120E',
+              'timber-soft': '#231B15',
+              vermilion: '#B9381E',
+              'vermilion-dark': '#8F2813',
+              cerulean: '#016194',
+              'cerulean-deep': '#01476D',
+              ochre: '#E5A01D',
+              'ochre-glow': '#FFD464',
+              jade: '#1B7A68',
+              plum: '#6D3B5E',
+            },
+            fontFamily: {
+              display: ['"Playfair Display"', 'Georgia', 'serif'],
+              serif: ['"Lora"', 'Georgia', 'serif'],
+              mono: ['"IBM Plex Mono"', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --bg-parchment: #f7f1e3;
+        --bg-timber: #17120e;
+        --color-vermilion: #b9381e;
+        --color-cerulean: #016194;
+        --color-ochre: #e5a01d;
+        --color-ochre-glow: #ffd464;
+        --color-jade: #1b7a68;
+        --hairline-light: rgba(104, 72, 42, 0.2);
+        --hairline-dark: rgba(245, 206, 128, 0.2);
+        --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      body {
+        background-color: var(--bg-parchment);
+        color: #1e1915;
+        font-family: 'Lora', Georgia, serif;
+        overflow-x: hidden;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* Subtle antique paper grain texture */
+      .archival-paper {
+        background-color: #f7f1e3;
+        background-image:
+          radial-gradient(circle at 18% 12%, rgba(229, 160, 29, 0.08), transparent 46%),
+          radial-gradient(circle at 86% 74%, rgba(185, 56, 30, 0.06), transparent 44%),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      }
+
+      .timber-surface {
+        background-color: #17120e;
+        background-image:
+          radial-gradient(circle at 50% 0%, rgba(229, 160, 29, 0.14), transparent 58%),
+          radial-gradient(circle at 12% 85%, rgba(1, 97, 148, 0.16), transparent 48%),
+          radial-gradient(circle at 90% 80%, rgba(185, 56, 30, 0.14), transparent 45%);
+      }
+
+      /* Full-bleed Cover Optical Illumination & Glowing Title */
+      .cover-stage {
+        position: relative;
+        width: 100%;
+        background: linear-gradient(135deg, #01476d 0%, #17120e 52%, #7a2312 100%);
+      }
+
+      .cover-photo {
+        transition:
+          filter 0.7s var(--ease-editorial),
+          transform 1.1s var(--ease-editorial);
+        filter: brightness(0.92) contrast(1.04) saturate(1.05);
+      }
+
+      body.lanterns-lit .cover-photo {
+        filter: brightness(1.06) contrast(1.07) saturate(1.16);
+      }
+
+      /* Warm lantern light beam positioned over the cover artwork's title panels */
+      .cover-title-aura {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+          radial-gradient(
+            ellipse 34% 38% at 32% 45%,
+            rgba(255, 218, 108, 0.32) 0%,
+            rgba(245, 166, 35, 0.12) 44%,
+            transparent 75%
+          ),
+          radial-gradient(
+            ellipse 24% 64% at 88% 52%,
+            rgba(255, 186, 73, 0.24) 0%,
+            rgba(185, 56, 30, 0.1) 48%,
+            transparent 76%
+          );
+        mix-blend-mode: screen;
+        opacity: 0.4;
+        transition: opacity 0.6s var(--ease-editorial);
+      }
+
+      body.lanterns-lit .cover-title-aura {
+        opacity: 0.85;
+        animation: coverAuraBreathe 4.6s ease-in-out infinite;
+      }
+
+      /* Cursor-following warm lantern glow on cover */
+      .cover-spotlight {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: radial-gradient(
+          360px circle at var(--spot-x, 34%) var(--spot-y, 46%),
+          rgba(255, 224, 125, 0.34),
+          rgba(235, 145, 36, 0.12) 42%,
+          transparent 72%
+        );
+        mix-blend-mode: screen;
+        opacity: 0;
+        transition: opacity 0.35s ease;
+      }
+
+      .cover-stage:hover .cover-spotlight {
+        opacity: 1;
+      }
+
+      /* Illuminated Editorial Display Title ("tít có thể sáng lên") */
+      .glow-title {
+        color: #fff6df;
+        text-wrap: balance;
+        transition:
+          text-shadow 0.55s var(--ease-editorial),
+          color 0.45s ease,
+          filter 0.55s ease;
+        text-shadow:
+          0 2px 14px rgba(18, 12, 8, 0.72),
+          0 0 18px rgba(245, 194, 66, 0.24);
+      }
+
+      .glow-title:hover,
+      body.lanterns-lit .glow-title {
+        color: #fffdf5;
+        text-shadow:
+          0 0 14px rgba(255, 226, 132, 0.85),
+          0 0 34px rgba(238, 162, 34, 0.62),
+          0 0 68px rgba(185, 56, 30, 0.42),
+          0 2px 10px rgba(18, 10, 6, 0.8);
+      }
+
+      body.lanterns-lit .glow-title-accent {
+        color: #ffe082;
+        animation: lanternTextPulse 3.8s ease-in-out infinite;
+      }
+
+      /* Subtle glowing headings inside timber dark sections when lanterns-lit */
+      body.lanterns-lit .section-glow-heading {
+        text-shadow:
+          0 0 18px rgba(255, 212, 100, 0.45),
+          0 0 42px rgba(185, 56, 30, 0.25);
+      }
+
+      @keyframes coverAuraBreathe {
+        0%,
+        100% {
+          opacity: 0.72;
+        }
+        50% {
+          opacity: 0.95;
+        }
+      }
+
+      @keyframes lanternTextPulse {
+        0%,
+        100% {
+          text-shadow:
+            0 0 14px rgba(255, 224, 125, 0.78),
+            0 0 34px rgba(232, 152, 28, 0.55),
+            0 0 64px rgba(185, 56, 30, 0.35);
+        }
+        50% {
+          text-shadow:
+            0 0 22px rgba(255, 236, 166, 0.96),
+            0 0 48px rgba(242, 172, 42, 0.75),
+            0 0 88px rgba(185, 56, 30, 0.5);
+        }
+      }
+
+      /* Floating gentle lantern embers on cover */
+      .ember-mote {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        border-radius: 9999px;
+        background: radial-gradient(circle, #fff3c4 0%, #f5b93b 55%, transparent 100%);
+        opacity: 0;
+        pointer-events: none;
+        animation: floatEmber var(--dur, 9s) ease-in-out infinite;
+        animation-delay: var(--delay, 0s);
+      }
+
+      @keyframes floatEmber {
+        0% {
+          transform: translate3d(0, 24px, 0) scale(0.7);
+          opacity: 0;
+        }
+        25% {
+          opacity: 0.75;
+        }
+        75% {
+          opacity: 0.45;
+        }
+        100% {
+          transform: translate3d(var(--drift, 16px), -90px, 0) scale(1.15);
+          opacity: 0;
+        }
+      }
+
+      /* Editorial quantitative numerals (clean lining zero without center dot) */
+      .stat-numeral {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-variant-numeric: lining-nums tabular-nums;
+      }
+
+      /* Ensure Vietnamese chapter sub-titles keep generous line-height across all breakpoints */
+      article h2 {
+        line-height: 1.42 !important;
+      }
+
+      /* Editorial measure and prose rhythm */
+      .editorial-prose p {
+        font-size: 1.075rem;
+        line-height: 1.88;
+        color: #29221c;
+        margin-bottom: 1.45rem;
+      }
+
+      .editorial-prose-dark p {
+        font-size: 1.075rem;
+        line-height: 1.88;
+        color: #ede4d3;
+        letter-spacing: 0.01em;
+        margin-bottom: 1.45rem;
+      }
+
+      /* Heritage ornament divider */
+      .heritage-rule {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .heritage-rule::before,
+      .heritage-rule::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background: currentColor;
+        opacity: 0.22;
+      }
+
+      /* Interactive Lantern Rib SVG smooth folding transitions */
+      .lantern-ribs-group {
+        transform-box: fill-box;
+        transform-origin: center center;
+        transition:
+          transform 0.55s var(--ease-editorial),
+          opacity 0.4s ease;
+      }
+
+      .lantern-ribs-folded {
+        transform: scaleX(0.32) scaleY(1.26);
+      }
+
+      .lantern-silk-shell {
+        transition:
+          opacity 0.45s var(--ease-editorial),
+          fill 0.45s ease,
+          filter 0.45s ease;
+      }
+
+      /* Scroll reveal (compositor-only, non-blocking fallback) */
+      .reveal-block {
+        opacity: 1;
+        transform: translateY(0);
+        transition:
+          opacity 0.65s var(--ease-editorial),
+          transform 0.65s var(--ease-editorial);
+      }
+
+      .js-ready .reveal-block:not(.is-visible) {
+        opacity: 0.08;
+        transform: translateY(18px);
+      }
+
+      /* Active nav underline */
+      .nav-link {
+        position: relative;
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -4px;
+        height: 1.5px;
+        background-color: #e5a01d;
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 0.25s var(--ease-editorial);
+      }
+
+      .nav-link:hover::after,
+      .nav-link.is-active::after {
+        transform: scaleX(1);
+      }
+
+      /* Click-to-zoom editorial photos & museum lightbox */
+      main img:not(#cover-artwork) {
+        cursor: zoom-in;
+        transition: transform 0.35s var(--ease-editorial), filter 0.3s ease;
+      }
+
+      main img:not(#cover-artwork):hover {
+        filter: brightness(1.04);
+      }
+
+      .lightbox-overlay {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s var(--ease-editorial);
+      }
+
+      .lightbox-overlay.is-open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .lightbox-img {
+        transform: scale(0.95);
+        transition: transform 0.3s var(--ease-editorial);
+      }
+
+      .lightbox-overlay.is-open .lightbox-img {
+        transform: scale(1);
+      }
+
+      /* Chapter IV: Right-side sparkling lantern background seamlessly masked into timber-surface */
+      .chuong4-lantern-panel {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        width: 100%;
+        pointer-events: none;
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(
+          to left,
+          rgba(0, 0, 0, 0.85) 0%,
+          rgba(0, 0, 0, 0.55) 36%,
+          rgba(0, 0, 0, 0.18) 70%,
+          rgba(0, 0, 0, 0) 96%
+        );
+        mask-image: linear-gradient(
+          to left,
+          rgba(0, 0, 0, 0.85) 0%,
+          rgba(0, 0, 0, 0.55) 36%,
+          rgba(0, 0, 0, 0.18) 70%,
+          rgba(0, 0, 0, 0) 96%
+        );
+      }
+
+      @media (min-width: 768px) {
+        .chuong4-lantern-panel {
+          width: 62%;
+          -webkit-mask-image: linear-gradient(
+            to left,
+            rgba(0, 0, 0, 1) 0%,
+            rgba(0, 0, 0, 0.94) 22%,
+            rgba(0, 0, 0, 0.68) 44%,
+            rgba(0, 0, 0, 0.34) 64%,
+            rgba(0, 0, 0, 0.1) 82%,
+            rgba(0, 0, 0, 0.02) 92%,
+            rgba(0, 0, 0, 0) 98%
+          );
+          mask-image: linear-gradient(
+            to left,
+            rgba(0, 0, 0, 1) 0%,
+            rgba(0, 0, 0, 0.94) 22%,
+            rgba(0, 0, 0, 0.68) 44%,
+            rgba(0, 0, 0, 0.34) 64%,
+            rgba(0, 0, 0, 0.1) 82%,
+            rgba(0, 0, 0, 0.02) 92%,
+            rgba(0, 0, 0, 0) 98%
+          );
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .chuong4-lantern-panel {
+          width: 56%;
+        }
+      }
+
+      @media (min-width: 1280px) {
+        .chuong4-lantern-panel {
+          width: 52%;
+        }
+      }
+
+      .chuong4-lantern-softmask {
+        position: absolute;
+        inset: 0;
+        -webkit-mask-image: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0) 0%,
+          rgba(0, 0, 0, 0.72) 10%,
+          rgba(0, 0, 0, 1) 20%,
+          rgba(0, 0, 0, 1) 80%,
+          rgba(0, 0, 0, 0.72) 90%,
+          rgba(0, 0, 0, 0) 100%
+        );
+        mask-image: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0) 0%,
+          rgba(0, 0, 0, 0.72) 10%,
+          rgba(0, 0, 0, 1) 20%,
+          rgba(0, 0, 0, 1) 80%,
+          rgba(0, 0, 0, 0.72) 90%,
+          rgba(0, 0, 0, 0) 100%
+        );
+      }
+
+      .chuong4-lantern-photo {
+        position: absolute;
+        inset: 0;
+        background-image: url('/assets/aistudio/hoian-nen_765cef6e.jpg');
+        background-size: cover;
+        background-position: 86% center;
+        filter: brightness(0.92) contrast(1.06) saturate(1.14);
+        opacity: 0.36;
+      }
+
+      @media (min-width: 768px) {
+        .chuong4-lantern-photo {
+          opacity: 0.9;
+        }
+      }
+
+      .chuong4-lantern-aura {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(ellipse 46% 32% at 76% 34%, rgba(255, 224, 130, 0.34) 0%, rgba(235, 148, 36, 0.14) 48%, transparent 76%),
+          radial-gradient(ellipse 42% 34% at 64% 68%, rgba(255, 198, 92, 0.3) 0%, rgba(185, 56, 30, 0.14) 50%, transparent 78%),
+          radial-gradient(ellipse 30% 26% at 86% 78%, rgba(255, 238, 170, 0.26) 0%, transparent 72%);
+        mix-blend-mode: screen;
+        animation: chuong4AuraPulse 5.4s ease-in-out infinite;
+      }
+
+      .chuong4-sparkle {
+        position: absolute;
+        width: var(--size, 6px);
+        height: var(--size, 6px);
+        border-radius: 9999px;
+        background: radial-gradient(circle, #fffdf2 0%, #ffe082 38%, rgba(229, 160, 29, 0.35) 68%, transparent 100%);
+        box-shadow: 0 0 12px 2px rgba(255, 224, 130, 0.65);
+        opacity: 0;
+        animation: chuong4SparkleTwinkle var(--dur, 3.8s) ease-in-out infinite;
+        animation-delay: var(--delay, 0s);
+      }
+
+      .chuong4-sparkle-star::before,
+      .chuong4-sparkle-star::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        background: linear-gradient(90deg, transparent, #fff7d6, transparent);
+        border-radius: 9999px;
+      }
+
+      .chuong4-sparkle-star::before {
+        width: 240%;
+        height: 1.5px;
+      }
+
+      .chuong4-sparkle-star::after {
+        width: 1.5px;
+        height: 240%;
+        background: linear-gradient(180deg, transparent, #fff7d6, transparent);
+      }
+
+      @keyframes chuong4AuraPulse {
+        0%,
+        100% {
+          opacity: 0.62;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes chuong4SparkleTwinkle {
+        0%,
+        100% {
+          opacity: 0.14;
+          transform: scale(0.65);
+        }
+        45% {
+          opacity: 0.98;
+          transform: scale(1.22);
+        }
+        70% {
+          opacity: 0.42;
+          transform: scale(0.88);
+        }
+      }
+
+      /* Reduced motion support */
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+        .js-ready .reveal-block:not(.is-visible) {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="archival-paper lanterns-lit selection:bg-ochre/30 selection:text-ink">
+    <!-- Top 3-Zone Editorial Navigation Bar -->
+    <header id="site-header" class="fixed top-0 inset-x-0 z-50 pointer-events-none">
+      <!-- Thin horizontal reading progress bar -->
+      <div class="h-[2px] w-full bg-transparent" aria-hidden="true">
+        <div
+          id="reading-progress"
+          class="h-full w-0 bg-gradient-to-r from-[#016194] via-[#E5A01D] to-[#B9381E] transition-[width] duration-150 ease-out"
+        ></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================================================================ -->
+      <!-- FULL-BLEED MAGAZINE COVER WITH GLOWING TITLE                     -->
+      <!-- ================================================================ -->
+      <section
+        id="bia-tap-chi"
+        aria-label="Trang bìa E-Magazine Đèn lồng Phố Hội"
+        class="cover-stage w-full overflow-hidden"
+      >
+        <!-- Full-bleed animated video cover -->
+        <video
+          id="cover-artwork"
+          src="/assets/aistudio/long_den__1__b68c5536.mp4"
+          poster="/assets/aistudio/Bia-long_den_pho_hoi_72ba4bd8.png"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-label="Bìa động E-Magazine Đèn lồng Phố Hội: Từ ký ức thương cảng đến đối thoại đương đại"
+          class="block w-full h-auto select-none"
+        ></video>
+
+        <!-- Optical warm glow layered over the cover's printed title & silk lanterns -->
+        <div class="cover-title-aura" aria-hidden="true"></div>
+        <div id="cover-spotlight" class="cover-spotlight" aria-hidden="true"></div>
+
+        <!-- Subtle floating silk-lantern embers -->
+        <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+          <span class="ember-mote" style="left: 18%; bottom: 26%; --dur: 8.5s; --delay: 0s; --drift: 18px"></span>
+          <span class="ember-mote" style="left: 34%; bottom: 38%; --dur: 10s; --delay: 1.8s; --drift: -14px"></span>
+          <span class="ember-mote" style="left: 48%; bottom: 22%; --dur: 9.2s; --delay: 3.1s; --drift: 20px"></span>
+          <span class="ember-mote" style="left: 82%; bottom: 30%; --dur: 7.8s; --delay: 0.9s; --drift: -12px"></span>
+          <span class="ember-mote" style="left: 91%; bottom: 48%; --dur: 11s; --delay: 2.4s; --drift: 14px"></span>
+        </div>
+
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- SAPO / EDITORIAL LEAD & ARCHIVAL STRIP                           -->
+      <!-- ================================================================ -->
+      <section id="mo-dau" class="relative py-16 sm:py-24 px-5 sm:px-8 border-b border-[#68482A]/20">
+        <div class="max-w-4xl mx-auto text-center">
+          <p class="font-display italic text-xl sm:text-2xl lg:text-[1.68rem] leading-[1.68] text-ink font-medium">
+            Khi màn đêm buông xuống bên dòng Hoài, ánh sáng ấm áp từ những chiếc đèn lồng không chỉ đánh thức vẻ trầm mặc của phố cổ Hội An mà còn mở ra một cuộc đối thoại mới giữa di sản trăm năm và hơi thở đương đại. Trước thềm Lễ hội Đèn lồng Quốc tế Hội An lần thứ nhất (HAILAF 2026), hành trình “up date” những khuôn mẫu cũ, đưa đèn lồng bước ra khỏi nếp nghĩ quen thuộc để trở thành tác phẩm, thành sứ giả văn hóa đang diễn ra sinh động trong từng nếp nhà, từng xưởng nghề và dưới mái đình xưa.
+          </p>
+
+          <!-- 4-column archival quantitative strip -->
+          <dl
+            id="archival-stats"
+            class="mt-14 pt-10 border-t border-[#68482A]/20 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-left"
+          >
+            <div>
+              <dd
+                class="stat-numeral text-2xl sm:text-3xl font-semibold text-cerulean"
+                data-counter-type="number"
+                data-target="1998"
+                data-duration="1500"
+              >
+                1998
+              </dd>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">Đêm Rằm Phố Cổ mở đường đưa đèn lồng ra thế giới</p>
+            </div>
+            <div>
+              <dd
+                class="stat-numeral text-2xl sm:text-3xl font-semibold text-vermilion"
+                data-counter-type="date-range"
+                data-start-day="3"
+                data-end-day="6"
+                data-month="12"
+                data-duration="1300"
+              >
+                3-6/12
+              </dd>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">HAILAF 2026 — Lễ hội Đèn lồng Quốc tế lần thứ nhất</p>
+            </div>
+            <div>
+              <dd
+                class="stat-numeral text-2xl sm:text-3xl font-semibold text-jade"
+                data-counter-type="prefixed-number"
+                data-prefix="Hơn "
+                data-target="300"
+                data-duration="1400"
+              >
+                Hơn 300
+              </dd>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">Năm tuổi của mái Đình Hội An đón triển lãm</p>
+            </div>
+            <div>
+              <dd
+                class="stat-numeral text-2xl sm:text-3xl font-semibold text-ochre"
+                data-counter-type="number"
+                data-target="93"
+                data-duration="1250"
+              >
+                93
+              </dd>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">Tuổi đời nghệ nhân Huỳnh Văn Ba gắn bó cây tre</p>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- CHAPTER I: ÁNH SÁNG CŨ TRONG NHỊP CHUYỂN ĐỘNG MỚI                -->
+      <!-- ================================================================ -->
+      <article id="chuong-1" class="py-16 sm:py-24 px-5 sm:px-8 border-b border-[#68482A]/20">
+        <div class="max-w-6xl mx-auto">
+          <div class="max-w-3xl mb-12 reveal-block">
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-ink leading-[1.42] sm:leading-[1.42] lg:leading-[1.42]">
+              Ánh sáng cũ trong nhịp<br />
+              chuyển động mới
+            </h2>
+          </div>
+
+          <!-- Asymmetric 70/30 editorial canvas -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-8 editorial-prose max-w-prose">
+              <p>
+                Nếu hỏi điều gì khiến du khách quốc tế vừa đặt chân tới phố cổ Hội An đã nhận ra ngay "chất" của miền đất này, câu trả lời thường bắt đầu từ ánh sáng. Với anh Helmut Ruckenstuhl, du khách đến từ Úc, chỉ hai tiếng sau khi nhận phòng khách sạn, anh đã dạo bước ra phố và lập tức bị giữ chân bởi những chiếc đèn lồng treo trước các ngôi nhà cổ. Từng thấy hình ảnh ấy qua những thước phim về Việt Nam, anh cảm nhận rõ ràng rằng đèn lồng chính là dấu hiệu nhận diện gần gũi và đặc trưng nhất của mảnh đất này. Đến mức anh và vợ chọn mua liền bốn chiếc đèn lồng với nhiều gam màu khác nhau để mang về làm quà cho gia đình, bạn bè, xem đó như một mảnh ký ức mang hương sắc Việt Nam.
+              </p>
+
+              <p>
+                Cũng lần đầu đặt chân đến Hội An trong hành trình xuyên Việt từ Bắc vào Nam, chị Silvia Brambilla, du khách Ý, không giấu được sự ngỡ ngàng trước vẻ đẹp của phố cổ Hội An và những chiếc đèn lồng lụa mềm mại. Vì vậy, vừa đặt chân đến phố cổ Hội An, lần đầu tiên thấy những chiếc đèn lồng đa sắc hút mắt treo trên phố, chị mê mải để tìm mua vài chiếc về treo trong khu vườn nhà.
+              </p>
+
+              <p>
+                Từ góc nhìn của những người làm di sản và văn hóa, đèn lồng Hội An không chỉ là vật trang trí chiếu sáng mà đã trở thành một phần lịch sử đô thị thương cảng quốc tế xưa. Ông Nguyễn Tấn Cường, Chủ tịch UBND phường Hội An, nhìn nhận truyền thống giăng đèn kết hoa cùng nghề làm đèn lồng tại đây đã có lịch sử hàng trăm năm, gắn với sự giao lưu văn hóa sâu sắc của thương cảng xưa.
+              </p>
+
+              <p>
+                Còn ông Quảng Văn Quý, Phó Giám đốc Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An, nhắc đến cột mốc sau năm 1998 khi Đêm Rằm Phố Cổ được tổ chức. Từ đó, chiếc đèn lồng của cư dân Phố Hội đã theo chân các du khách trong nước và quốc tế đi khắp thế giới. Cũng nhờ đó mà nghề làm đèn lồng ở Hội An phát triển mạnh mẽ, đa dạng kiểu dáng và trở thành mặt hàng có giá trị kinh tế, xuất khẩu sang nhiều thị trường.
+              </p>
+
+              <p>
+                Thế nhưng, khi nhịp sống du lịch đổi thay và yêu cầu trải nghiệm ngày càng khắt khe hơn, những gì vốn đã quá quen thuộc cũng đứng trước phép thử mới. Nhiều năm qua, hình ảnh đèn lồng phố cổ đôi lúc bị đóng khung trong những thói quen cũ. Sản xuất theo đơn đặt hàng khép kín, phụ thuộc mùa vụ, trang trí phố xá có chỗ chưa thật đồng đều khi cụm quá dày, cụm quá sặc sỡ hoặc lại mờ nhạt, và một số kỹ thuật chế tác tinh xảo đứng trước nguy cơ mai một. Việc tổ chức Lễ hội Đèn lồng Quốc tế Hội An lần thứ nhất (HAILAF 2026) từ ngày 3 đến 6-12 vì thế không chỉ là một sự kiện văn hóa – du lịch, mà là cú chạm để thay đổi tư duy làm nghề, làm mới cách kể chuyện về di sản và đưa chiếc đèn lồng Hội An bước vào không gian sáng tạo rộng mở hơn.
+              </p>
+            </div>
+
+            <!-- Right Margin Notes Rail (Museum & Editorial Pattern D) -->
+            <aside aria-label="Ghi chú tư liệu Chương I" class="lg:col-span-4 space-y-8 lg:pt-2">
+              <div class="bg-parchment-deep/75 border border-[#68482A]/20 rounded overflow-hidden">
+                <div class="bg-[#231B15] space-y-[2px]">
+                  <figure>
+                    <img
+                      src="/assets/aistudio/hoi_an-3_ac3d29d8.jpg"
+                      alt="Du khách quốc tế dừng chân trước cửa tiệm đèn lồng lụa rực rỡ dưới mái ngói rêu phong phố cổ Hội An"
+                      referrerpolicy="no-referrer"
+                      class="w-full aspect-[4/3] object-cover object-center block"
+                    />
+                  </figure>
+                  <div class="grid grid-cols-2 gap-[2px]">
+                    <figure>
+                      <img
+                        src="/assets/aistudio/hoi_an-2_ca4dd465.jpg"
+                        alt="Những chiếc đèn lồng sắc vàng, trắng, đỏ treo dưới giàn hoa giấy phố cổ Hội An"
+                        referrerpolicy="no-referrer"
+                        class="w-full aspect-[10/11] object-cover object-center block"
+                      />
+                    </figure>
+                    <figure>
+                      <img
+                        src="/assets/aistudio/hoi_an-4_84dd0d29.jpg"
+                        alt="Du khách quốc tế dạo bước bên dãy nhà tường vàng treo đèn lồng họa tiết tại Hội An"
+                        referrerpolicy="no-referrer"
+                        class="w-full aspect-[10/11] object-cover object-center block"
+                      />
+                    </figure>
+                  </div>
+                </div>
+
+                <div class="p-6">
+                  <div class="space-y-4">
+                    <div class="pb-4 border-b border-[#68482A]/15">
+                      <p class="font-display font-semibold text-base text-ink">Helmut Ruckenstuhl</p>
+                      <p class="text-xs text-ink-muted mb-1.5">Du khách đến từ Úc</p>
+                      <p class="text-sm leading-relaxed text-[#382F27]">
+                        Rảo bước ra phố chỉ 2 giờ sau khi nhận phòng, cùng vợ chọn mua ngay 4 chiếc đèn lồng nhiều gam màu mang về làm mảnh ký ức Việt Nam.
+                      </p>
+                    </div>
+                    <div>
+                      <p class="font-display font-semibold text-base text-ink">Silvia Brambilla</p>
+                      <p class="text-xs text-ink-muted mb-1.5">Du khách Ý · Hành trình xuyên Việt</p>
+                      <p class="text-sm leading-relaxed text-[#382F27]">
+                        Ngỡ ngàng trước vẻ đẹp mềm mại của đèn lồng lụa đa sắc, mê mải tìm mua mang về treo trong khu vườn nhà.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+
+      <!-- Full-bleed editorial photo spread after Chapter I -->
+      <section aria-label="Hình ảnh xưởng nghề làm đèn lồng Hội An" class="w-full border-b border-[#68482A]/20 bg-parchment">
+        <figure class="w-full">
+          <img
+            src="/assets/aistudio/hoi_an-1_6df96432.jpg"
+            alt="Những chiếc đèn lồng lụa đa sắc cùng khoảnh khắc tỉ mỉ dán vải, tạo khung nan của người thợ thủ công Hội An"
+            referrerpolicy="no-referrer"
+            class="w-full h-auto block"
+          />
+        </figure>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- CHAPTER II: THỔI HỒN VÀO ĐÈN LỒNG PHỐ HỘI                        -->
+      <!-- ================================================================ -->
+      <article id="chuong-2" class="py-16 sm:py-24 px-5 sm:px-8 border-b border-[#68482A]/20">
+        <div class="max-w-6xl mx-auto">
+          <div class="max-w-3xl mb-12 reveal-block">
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-ink leading-[1.42] sm:leading-[1.42] lg:leading-[1.42]">
+              Thổi hồn vào đèn lồng Phố Hội
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-8 editorial-prose max-w-prose">
+              <p>
+                Đằng sau mỗi chiếc đèn lồng tỏa sáng giữa đêm phố cổ là cả một quá trình lao động lặng lẽ, tỉ mỉ mà người ngoài khó hình dung hết. Nghệ nhân Huỳnh Văn Ba, 93 tuổi, gắn bó với nghề thủ công và cây tre gần tám chục năm, vẫn nhớ như in những ngày đầu gắn bó với tre nứa ở vùng quê. Với ông, làm đèn lồng không thể vội vàng hay qua loa; từ khâu chọn tre, xử lý nguyên liệu đến vót nan đều đòi hỏi sự kiên nhẫn và cái tâm giữ nghề. Ông bảo, làm nghề thủ công mỹ nghệ muốn làm giàu thì khó, bởi có những dáng đèn phải mất hàng tháng trời mày mò, thử nghiệm, thậm chí tháo ra làm lại mới ra được hình dáng ưng ý. Nhưng chính sự bền bỉ qua bao thăng trầm ấy đã giúp nghề đèn lồng bén rễ, lan tỏa nơi nơi.
+              </p>
+
+              <p>
+                Tiếp nối mạch nghề của gia đình, nghệ nhân Huỳnh Văn Trung, 60 tuổi, con trai Nghệ nhân Huỳnh Văn Ba cho biết, ngày trước đèn lồng chủ yếu làm khung cố định, dán giấy màu, chỉ phù hợp treo trong nhà. Sau này, cha ông là nghệ nhân Huỳnh Văn Ba, đã phục chế, cải tiến để đèn có thể gấp gọn tiện lợi và chuyển sang dùng chất liệu vải chịu được mưa nắng ngoài trời, đáp ứng nhu cầu thực tế của đời sống và du khách. Theo ông Trung, thị trường hiện chuộng nhiều nhất là dáng củ tỏi và dáng tròn, bên cạnh hơn mười kiểu dáng khác và những mẫu vẽ tay theo yêu cầu riêng của khách như phong cảnh đồng quê, cây cầu, con vật gắn với ký ức quê hương. Để giữ nhịp sản xuất ổn định và tạo việc làm cho thợ, cơ sở của ông duy trì khoảng 8 đến 10 người làm thường xuyên, kết hợp cho một số thợ nhận gia công tại nhà vào lúc rảnh rỗi, bởi nghề này mang tính mùa vụ khá rõ, rộn ràng nhất vào những tháng cuối năm trước Tết Nguyên đán còn các tháng khác thì làm lai rai.
+              </p>
+
+              <!-- Editorial Pull Quote (No thick left accent border — hairline top & bottom) -->
+              <figure class="my-10 py-8 border-y border-[#68482A]/30 text-center">
+                <blockquote class="font-display italic text-2xl sm:text-[1.75rem] leading-relaxed text-vermilion-dark">
+                  “Làm khung nan đến dán vải màu làm sao lồng đèn khi gấp xếp rồi bung ra lại vẫn giữ nguyên phom dáng, không gãy nan, không nhàu vải.”
+                </blockquote>
+                <figcaption class="mt-4 text-xs sm:text-sm font-serif text-ink-muted">
+                  Chị Trần Thị Lài · 22 năm gắn bó tại Xưởng sản xuất đèn lồng Huỳnh Văn Ba
+                </figcaption>
+              </figure>
+
+              <p>
+                Với những người trẻ hoặc người rẽ ngang theo nghề, hành trình ấy càng nhiều thử thách. Chị Trần Thị Lài, 47 tuổi, thợ thủ công tại Xưởng sản xuất đèn lồng Huỳnh Văn Ba (phường Hội An Đông, TP Đà Nẵng), vợ nghệ nhân Huỳnh Văn Trung, kể lại những ngày đầu mới về làm dâu và tập làm đèn lồng. Chị là con gái miền Tây nam bộ, từ việc chỉ quen may vá, vừa lo chăm con nhỏ vừa xoay xở việc nhà, chị từng lúng túng, làm mãi không đạt, có lúc nản lòng muốn quay lại miền Nam kiếm sống. Nhưng chính sự kiên nhẫn dìu dắt và cách cha chồng âm thầm tháo ra làm lại những sản phẩm chưa đạt để giữ tinh thần cho con cháu đã giúp chị trụ lại được với nghề suốt 22 năm qua. Chị Lài chia sẻ, làm đèn lồng tưởng dễ mà khó. Khó ở chỗ dán sao cho khéo, cho vải không nhăn, không chùng. Vót nan phải đều tay, phải cảm nhận từ đầu ngón tay. Làm khung nan đến dán vải màu làm sao lồng đèn khi gấp xếp rồi bung ra lại vẫn giữ nguyên phom dáng, không gãy nan, không nhàu vải. Nhiều năm qua, ngoài làm nghề, gia đình chị còn tham gia truyền nghề cho lao động địa phương, cả những người khuyết tật được chính quyền gửi đến để học nghề, hỗ trợ từng bước để họ có thêm kỹ năng và sinh kế.
+              </p>
+
+              <p>
+                Nếu thế hệ đi trước giữ vững nền tảng truyền thống thì lớp nghệ nhân trẻ lại mang đến những làn gió thử nghiệm mới. Nghệ nhân Trương Tấn Thọ, 39 tuổi, bắt đầu tìm tòi làm đèn lồng ở Hội An khoảng mười năm trước, từng có quãng nghỉ hai, ba năm để tập trung nghiên cứu chất liệu giấy trước khi quay lại phối hợp làm đèn lồng dựa trên nền tảng khung sườn đặc trưng của Hội An. Theo anh, đèn lồng Hội An có nét riêng dễ nhận diện so với nhiều nơi. Khung sườn đèn lồng Hội An được xếp theo chiều dọc. Khi xếp lại thì đẩy dài ra chứ không xếp dẹp ngang như kiểu của Nhật hay Trung Hoa. Phần đầu đèn có nét gù tròn tinh tế. Anh Thọ cho rằng, trên nền tảng mỹ học cốt lõi ấy, thế hệ trẻ theo nghề làm lồng đèn ngày nay đã mạnh dạn biến tấu về chất liệu, kiểu dáng, kết hợp yếu tố đương đại để phù hợp thị hiếu mới, nhưng vẫn giữ trọn cái hồn thủ công. Khi bước vào Lễ hội Đèn lồng Quốc tế 2026, anh Thọ thấy rõ sự hào hứng của các xưởng nghề và nghệ nhân. Ai cũng muốn tạo ra một chiếc đèn lồng thật sự ấn tượng để phô diễn tay nghề tài hoa, sáng tạo và chia sẻ kinh nghiệm cho nhau, thay vì làm theo đơn đặt hàng riêng lẻ như trước đây.
+              </p>
+            </div>
+
+            <!-- Artisan Portrait Dossier Margin Rail -->
+            <aside aria-label="Chân dung nghệ nhân giữ nghề" class="lg:col-span-4 space-y-5 lg:pt-2">
+              <div class="bg-parchment-deep/70 border border-[#68482A]/20 rounded overflow-hidden">
+                <figure class="bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/_ng_Huynh_Van_Ba_57b384e4.jpg"
+                    alt="Chân dung Nghệ nhân Huỳnh Văn Ba, 93 tuổi, đang nâng niu khung đèn lồng tre truyền thống"
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[10/11] object-cover object-top block"
+                  />
+                </figure>
+                <div class="p-5">
+                  <div class="flex items-baseline justify-between gap-2 mb-1">
+                    <h3 class="font-display font-semibold text-ink">Nghệ nhân Huỳnh Văn Ba</h3>
+                    <span class="font-mono tabular-nums text-xs text-vermilion">93 tuổi</span>
+                  </div>
+                  <p class="text-sm text-[#3A3028] leading-relaxed">
+                    Gần 80 năm gắn bó cây tre; người phục chế và sáng tạo cơ chế gấp gọn, chuyển từ dán giấy sang vải bền mưa nắng.
+                  </p>
+                </div>
+              </div>
+
+              <div class="bg-parchment-deep/70 border border-[#68482A]/20 rounded overflow-hidden">
+                <figure class="bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/_ng_Huynh_Van_trung_9712db7f.jpg"
+                    alt="Nghệ nhân Huỳnh Văn Trung đang hoàn thiện khung đèn lồng tre tại cơ sở sản xuất đèn lồng Huỳnh Văn Ba"
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[4/3] object-cover object-center block"
+                  />
+                </figure>
+                <div class="p-5">
+                  <div class="flex items-baseline justify-between gap-2 mb-1">
+                    <h3 class="font-display font-semibold text-ink">Nghệ nhân Huỳnh Văn Trung</h3>
+                    <span class="font-mono tabular-nums text-xs text-cerulean">60 tuổi</span>
+                  </div>
+                  <p class="text-sm text-[#3A3028] leading-relaxed">
+                    Duy trì 8–10 thợ thường xuyên cùng thợ gia công tại nhà, phát triển hơn 10 kiểu dáng và dòng đèn vẽ tay ký ức quê hương.
+                  </p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+
+      <!-- Horizontal 7-photo editorial workshop cluster after Chapter II -->
+      <section
+        aria-label="Bộ ảnh xưởng nghề đèn lồng của nghệ nhân Huỳnh Văn Trung"
+        class="w-full py-10 sm:py-14 px-5 sm:px-8 border-y border-[#F5CE80]/25 bg-[#9B0E0E]"
+      >
+        <div class="max-w-7xl mx-auto">
+          <!-- Row 1: 3 crafting process photos placed ahead of the 4-photo row -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-3 sm:mb-4">
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-12_d670ca7f.jpg"
+                alt="Đôi tay người thợ tỉ mỉ xâu dây ghép từng thanh nan tre tại xưởng đèn lồng nghệ nhân Huỳnh Văn Trung"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-center block"
+              />
+            </figure>
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-11_d9a8c9b7.jpg"
+                alt="Những khung nan tre mộc sau khi tạo hình và định dáng xếp ngay ngắn tại xưởng sản xuất"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-center block"
+              />
+            </figure>
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-10_522dc135.jpg"
+                alt="Người thợ khéo léo căng dán vải lụa đỏ lên khung đèn tại xưởng của nghệ nhân Huỳnh Văn Trung"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-top block"
+              />
+            </figure>
+          </div>
+
+          <!-- Row 2: 4 finished lantern photos -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-6_6fec455a.jpg"
+                alt="Những dãy đèn lồng lụa vẽ họa tiết cổ điển tỏa sáng ấm áp trong xưởng nghề Hội An"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-center block"
+              />
+            </figure>
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-7_b7353aca.jpg"
+                alt="Những chiếc đèn lồng dáng củ tỏi và dáng tròn bọc vải xanh vừa hoàn thiện bên những khung nan tre"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-center block"
+              />
+            </figure>
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-8_9daa59d3.jpg"
+                alt="Sự kết hợp giữa dáng đèn lụa trắng mộc mạc và chất liệu vải họa tiết đương đại tại Hội An"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-center block"
+              />
+            </figure>
+            <figure class="overflow-hidden rounded bg-[#231B15]">
+              <img
+                src="/assets/aistudio/hoi_an-9_0f0f1e05.jpg"
+                alt="Tác phẩm thủ công từ tre nứa hòa cùng ánh sáng đa sắc của đèn lồng Phố Hội"
+                referrerpolicy="no-referrer"
+                class="w-full aspect-[4/5] object-cover object-center block"
+              />
+            </figure>
+          </div>
+
+          <!-- Unified caption for the entire cluster -->
+          <p class="mt-6 max-w-4xl mx-auto text-center font-serif italic text-sm sm:text-[0.95rem] leading-relaxed text-[#FFF3D6]/90">
+            Xưởng của nghệ nhân Huỳnh Văn Trung tại 15A Phan Đình Phùng (phường Hội An Đông, TP Đà Nẵng). Đằng sau những chiếc đèn lồng rực rỡ sắc màu là nhiều công đoạn chế tác đòi hỏi sự khéo léo và tỉ mỉ. Từ tạo hình khung tre, định dáng sản phẩm đến hoàn thiện từng chi tiết, mỗi người thợ đều góp sức để làm nên những chiếc đèn mang dấu ấn thủ công riêng của phố Hội.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- CHAPTER III: KHI DI SẢN BƯỚC RA KHỎI "VỎ BỌC" QUEN THUỘC         -->
+      <!-- ================================================================ -->
+      <article id="chuong-3" class="py-16 sm:py-24 px-5 sm:px-8 border-b border-[#68482A]/20">
+        <div class="max-w-6xl mx-auto">
+          <div class="max-w-3xl mb-12 reveal-block">
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-ink leading-[1.42] sm:leading-[1.42] lg:leading-[1.42]">
+              Khi di sản bước ra khỏi<br />
+              “vỏ bọc” quen thuộc
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-8 editorial-prose max-w-prose">
+              <p>
+                Điểm đáng chú ý nhất trong bức tranh đèn lồng Hội An dịp này là sự dịch chuyển trong tư duy tiếp cận. Từ một vật dụng trang trí quen thuộc, chiếc đèn lồng đang được đặt vào những cuộc đối thoại mới về thẩm mỹ, môi trường và công nghiệp sáng tạo.
+              </p>
+
+              <p>
+                Chị Lê Thu Hiền, 45 tuổi, nhà sáng lập Legacy Brand, cố vấn chiến lược thương hiệu và truyền thông Chương trình Lễ hội Đèn lồng Quốc tế Hội An 2026 cho biết, với thời gian chuẩn bị gấp rút chỉ khoảng hai tháng, ê-kíp phải lựa chọn đội ngũ nhân sự nòng cốt có kinh nghiệm làm việc liên ngành và gắn kết chặt chẽ với cộng đồng địa phương, chính quyền phường Hội An cùng Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An. Theo chị Hiền, ngay từ đầu, ban tổ chức xác định cộng đồng và người dân chính là chủ thể của lễ hội. Mục tiêu không chỉ dừng ở việc trưng bày những chiếc đèn xinh xắn, mà là nâng tầm chiếc đèn lồng thành "chủ thể đối thoại", thành sứ giả văn hóa của Hội An trong giao lưu quốc tế, cũng như nâng giá trị sản phẩm để đèn lồng có thể hiện diện như một tác phẩm nghệ thuật có chiều sâu.
+              </p>
+
+              <p>
+                Cái chạm “up date” của đèn lồng Phố Hội ngày nay thể hiện rõ qua việc mở rộng bảng chất liệu bản địa và đương đại. Thay vì chỉ quanh quẩn với lụa hay vải truyền thống, nhiều sáng tạo mới đã tìm đến những chất liệu mang đậm dấu ấn địa phương như da vỏ xoài thực vật, chiếu cói Kim Bồng, gỗ xá xị Kim Bồng, tre nứa hay giấy làm từ dừa Cẩm Thanh. Ở một góc nhìn khác, ngành may đo và thời trang truyền thống tại Hội An cũng lấy chính đèn lồng làm nguồn cảm hứng. Chị Nguyễn Thị Lan, đại diện cơ sở Yaly Couture tại Hội An chia sẻ rằng, bảng màu cam, vàng, xanh, tím, phom dáng phồng – rủ và hiệu ứng ánh sáng xuyên thấu của đèn lồng đã gợi mở cho thiết kế trang phục dự tiệc, trang phục ứng dụng mang âm hưởng Á Đông kết hợp nét hiện đại. Theo chị Lan, du khách quốc tế, đặc biệt là khách châu Âu, Mỹ, Úc, Hàn Quốc hay Ấn Độ - ngày càng tìm kiếm những giá trị chân thật, nguyên bản từ chất liệu địa phương và đôi tay người thợ Hội An, hòa quyện cùng sự tinh tế đương đại.
+              </p>
+
+              <p>
+                Ở vai trò giám tuyển Lễ hội Đèn lồng Quốc tế Hội An 2026, anh Trần Trung Lĩnh, 49 tuổi, nhìn nhận bài toán lớn nhất của sự kiện lần đầu tổ chức là làm sao tạo được sự khác biệt và nâng tầm trải nghiệm khi bản thân phố cổ Hội An vốn đã là một "triển lãm đèn lồng" sống động mỗi đêm. Khi đưa đèn lồng ra không gian ngoài trời với quy mô lớn hơn, giữa thời điểm Hội An thường có những cơn mưa cuối năm, bài toán chống chịu thời tiết, lựa chọn vật liệu bền bỉ và giữ được tinh thần giao lưu văn hóa giữa nghệ nhân Hội An với nghệ sĩ, bạn bè quốc tế trở thành thử thách không nhỏ. Anh Lĩnh cho rằng điểm mới của lễ hội nằm ở tinh thần đồng hành, cùng sáng tạo và mở ra một "sân khấu" để các nghệ nhân phô diễn hết tay nghề, ý tưởng của mình, thay vì chỉ dừng lại ở sản xuất nhỏ lẻ theo đơn hàng như trước.
+              </p>
+            </div>
+
+            <!-- Curatorial Voices Margin Rail -->
+            <aside aria-label="Nhân vật đối thoại Chương III" class="lg:col-span-4 space-y-6 lg:pt-2">
+              <div class="bg-parchment-deep/80 border border-[#68482A]/20 rounded overflow-hidden">
+                <figure class="bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/hoi_an-5_31f0cc6a.jpg"
+                    alt="Chị Nguyễn Thị Lan, đại diện Yaly Couture Hội An, chăm chút chất liệu và phom dáng trang phục lấy cảm hứng từ đèn lồng Phố Hội"
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[3/2] object-cover object-center block"
+                  />
+                </figure>
+                <div class="p-6">
+                  <p class="font-display font-semibold text-lg text-ink mb-2">Chị Nguyễn Thị Lan</p>
+                  <p class="text-sm leading-relaxed text-[#382F27]">
+                    Chuyển hóa bảng màu cam, vàng, xanh, tím cùng phom dáng phồng – rủ và độ xuyên thấu của đèn lồng thành trang phục dự tiệc và ứng dụng đương đại.
+                  </p>
+                </div>
+              </div>
+
+              <figure>
+                <img
+                  src="/assets/aistudio/hoi_an-13_a7e90dc7.jpg"
+                  alt='Tác phẩm đèn lồng "Mực đom đóm - Dải lụa ánh sáng" của thành phố Namerikawa (Nhật Bản) được trưng bày tại khu vực An Hội, ven sông Hoài.'
+                  referrerpolicy="no-referrer"
+                  class="w-full h-auto rounded block"
+                />
+                <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                  Tác phẩm đèn lồng "Mực đom đóm - Dải lụa ánh sáng" của thành phố Namerikawa (Nhật Bản) được trưng bày tại khu vực An Hội, ven sông Hoài.
+                </figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/assets/aistudio/hoi_an-14_0072a610.jpg"
+                  alt="Sắc đèn mới từ Tama, thành phố Tama, Nhật Bản."
+                  referrerpolicy="no-referrer"
+                  class="w-full h-auto rounded block"
+                />
+                <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                  Sắc đèn mới từ Tama, thành phố Tama, Nhật Bản.
+                </figcaption>
+              </figure>
+            </aside>
+          </div>
+
+          <!-- 6-Photo International Lantern Exchange Cluster (HAILAF 2026) -->
+          <div class="mt-14 space-y-3 sm:space-y-4">
+            <!-- Top panoramic showcase -->
+            <figure>
+              <div class="overflow-hidden rounded bg-[#231B15]">
+                <img
+                  src="/assets/aistudio/hoi_an-20_d9bdb8c2.jpg"
+                  alt="Ánh sáng chiếu qua lụa, thành phố Jinju, Hàn Quốc."
+                  referrerpolicy="no-referrer"
+                  class="w-full aspect-[21/9] object-cover object-center block"
+                />
+              </div>
+              <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                Ánh sáng chiếu qua lụa, thành phố Jinju, Hàn Quốc.
+              </figcaption>
+            </figure>
+
+            <!-- Middle 2-column row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+              <figure>
+                <div class="overflow-hidden rounded bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/hoi_an-17_e71c8f6d.jpg"
+                    alt="Toàn cảnh khu trưng bày cụm đèn lồng nghệ thuật của 12 thành phố thuộc 8 quốc gia châu Á trên đường Nguyễn Phúc Chu, phường Hội An, TP Đà Nẵng trước lễ khai mạc tối 3-12."
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[4/3] object-cover object-center block"
+                  />
+                </div>
+                <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                  Toàn cảnh khu trưng bày cụm đèn lồng nghệ thuật của 12 thành phố thuộc 8 quốc gia châu Á trên đường Nguyễn Phúc Chu, phường Hội An, TP Đà Nẵng trước lễ khai mạc tối 3-12.
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="overflow-hidden rounded bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/hoi_an-18_9b92c348.jpg"
+                    alt="Tác phẩm “Đèn lồng hạnh phúc” đến từ Singapore"
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[4/3] object-cover object-center block"
+                  />
+                </div>
+                <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                  Tác phẩm “Đèn lồng hạnh phúc” đến từ Singapore
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- Bottom 2-column row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+              <figure>
+                <div class="overflow-hidden rounded bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/hoi_an-15_9d302675.jpg"
+                    alt="Đèn lồng sử dụng vải nhuộm Chusen, sản phẩm thủ công truyền thống của thành phố Sakai (Nhật Bản), do những người thợ Hội An chế tác."
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[4/3] object-cover object-center block"
+                  />
+                </div>
+                <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                  Đèn lồng sử dụng vải nhuộm Chusen, sản phẩm thủ công truyền thống của thành phố Sakai (Nhật Bản), do những người thợ Hội An chế tác.
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="overflow-hidden rounded bg-[#231B15]">
+                  <img
+                    src="/assets/aistudio/hoi_an-19_0bc27029.jpg"
+                    alt="Tác phẩm: “Indonesia tuyệt vời, thành phố Solo, Indonesia”: Hình tượng tuấn mã Jaran Kepang hiện lên như biểu trưng của khí phách dũng cảm, nội lực mạnh mẽ và sự kiên cường bền bỉ đến từ Indonesia."
+                    referrerpolicy="no-referrer"
+                    class="w-full aspect-[4/3] object-cover object-center block"
+                  />
+                </div>
+                <figcaption class="mt-2 text-xs font-serif italic leading-relaxed text-ink-muted">
+                  Tác phẩm: “Indonesia tuyệt vời, thành phố Solo, Indonesia”: Hình tượng tuấn mã Jaran Kepang hiện lên như biểu trưng của khí phách dũng cảm, nội lực mạnh mẽ và sự kiên cường bền bỉ đến từ Indonesia.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ================================================================ -->
+      <!-- CHAPTER IV: ĐIỂM CHẠM "NÉT MỘC NÉT THANH" DƯỚI MÁI ĐÌNH XƯA      -->
+      <!-- ================================================================ -->
+      <article
+        id="chuong-4"
+        class="relative overflow-hidden timber-surface text-[#F7F1E3] py-20 sm:py-28 px-5 sm:px-8 border-b border-[#F5CE80]/15"
+      >
+        <!-- Decorative Right-Side Sparkling Lantern Background Blending into Dark Timber -->
+        <div class="chuong4-lantern-panel" aria-hidden="true">
+          <div class="chuong4-lantern-softmask">
+            <div class="chuong4-lantern-photo"></div>
+            <div class="chuong4-lantern-aura"></div>
+          </div>
+
+          <!-- Twinkling lantern light glints -->
+          <span class="chuong4-sparkle chuong4-sparkle-star" style="right: 15%; top: 18%; --size: 7px; --dur: 3.6s; --delay: 0.2s;"></span>
+          <span class="chuong4-sparkle" style="right: 27%; top: 26%; --size: 5px; --dur: 4.4s; --delay: 1.1s;"></span>
+          <span class="chuong4-sparkle chuong4-sparkle-star" style="right: 11%; top: 38%; --size: 8px; --dur: 4.1s; --delay: 0.7s;"></span>
+          <span class="chuong4-sparkle" style="right: 34%; top: 43%; --size: 5px; --dur: 3.4s; --delay: 1.8s;"></span>
+          <span class="chuong4-sparkle chuong4-sparkle-star" style="right: 21%; top: 54%; --size: 7px; --dur: 4.8s; --delay: 0.4s;"></span>
+          <span class="chuong4-sparkle" style="right: 9%; top: 64%; --size: 6px; --dur: 3.9s; --delay: 2.1s;"></span>
+          <span class="chuong4-sparkle chuong4-sparkle-star" style="right: 30%; top: 72%; --size: 8px; --dur: 4.5s; --delay: 1.4s;"></span>
+          <span class="chuong4-sparkle" style="right: 18%; top: 82%; --size: 5px; --dur: 3.7s; --delay: 2.6s;"></span>
+          <span class="chuong4-sparkle" style="right: 39%; top: 32%; --size: 4px; --dur: 4.9s; --delay: 0.9s;"></span>
+          <span class="chuong4-sparkle" style="right: 41%; top: 61%; --size: 4px; --dur: 4.2s; --delay: 2.3s;"></span>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto">
+          <div class="lg:mr-auto lg:w-[68%] xl:w-[65%] max-w-3xl">
+            <div class="mb-10 sm:mb-12 reveal-block">
+              <h2 class="section-glow-heading font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-semibold text-[#FFF6DF] leading-[1.42] sm:leading-[1.42] lg:leading-[1.42]">
+                Điểm chạm “Nét mộc nét thanh” dưới mái đình xưa
+              </h2>
+            </div>
+
+            <!-- Full Chapter IV Prose -->
+            <div class="editorial-prose-dark">
+              <p>
+                Giữa nhịp chuyển động ấy, không gian Đình Hội An – ngôi đình trầm mặc hơn 300 năm tuổi – mang đến một khoảng lặng đầy suy tư khi tiếp nối mạch nguồn văn hóa từ "Hồn phố trăm năm – Mạch ngầm thuần hậu" bằng lát cắt mang tên "Nét mộc nét thanh" trong khuôn khổ Lễ hội Đèn lồng Quốc tế Hội An 2026.
+              </p>
+
+              <p>
+                Nếu bước chân vào không gian ấy, người xem có thể cảm nhận rõ hai tầng sắc thái đối lập mà hòa quyện. "Nét mộc" bắt đầu từ cụm tác phẩm tre của nghệ nhân Võ Tấn Tân ngoài sân đình, dẫn vào khu trưng bày 15 chiếc đèn mộc, nơi có 5 tác phẩm thủ công của nghệ nhân Huỳnh Văn Ba khi chiếc đèn chưa khoác lớp áo lụa cùng 10 khuôn đèn mộc mạc mang đặc trưng riêng của đèn lồng Hội An. Nhìn những chiếc đèn mộc ấy, người xem thấy được xương sống, cấu trúc và sự mộc mạc nguyên thủy của nghề trước khi khoác lên mình sắc màu rực rỡ.
+              </p>
+
+              <p>
+                Tiếp nối là "Nét thanh" – nơi ánh sáng và chất liệu mở ra những tầng cảm xúc mới: từ đèn lụa khổ lớn mang nét dịu dàng của nghệ sĩ Đức Bẹt đến đèn vải sen và vải tái chế của họa sĩ Văn Trí và Hồ Đức Chính. Đáng chú ý, lần đầu tiên những chiếc đèn kể câu chuyện môi trường làm từ da xoài, vải sen, sắc rêu cổ Hội An, gỗ xá xị cùng hội tụ dưới mái đình cổ kính. Không dừng lại ở thị giác, không gian trưng bày còn có điểm chạm văn chương qua bài thơ của Nhà nghiên cứu Nhật Chiêu sáng tác riêng cho lễ hội – một dấu ấn gợi mở chiều sâu triết lý và cảm quan thẩm mỹ về sự giao hòa giữa thiên nhiên, con người và ánh sáng.
+              </p>
+
+              <p>
+                Giữa phố xá rộn ràng đón khách và sắc màu lễ hội, sự hiện diện của "Nét mộc nét thanh" giống như một nốt trầm lắng để nhắc nhớ rằng đổi mới không có nghĩa là dứt lìa quá khứ. Ngược lại, chính sự am hiểu chất liệu bản địa, sự trân trọng công sức người thợ và những câu chuyện môi trường, văn hóa mới là chất keo giúp di sản sống khỏe trong đời sống đương đại.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ================================================================ -->
+      <!-- CHAPTER V: GIỮ MẠCH NGUỒN ĐỂ ÁNH ĐÈN ĐI XA                       -->
+      <!-- ================================================================ -->
+      <article id="chuong-5" class="pt-16 sm:pt-24">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 pb-16 sm:pb-20">
+          <div class="max-w-3xl mx-auto mb-12 reveal-block">
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-ink leading-[1.42] sm:leading-[1.42] lg:leading-[1.42]">
+              Giữ mạch nguồn để ánh đèn đi xa
+            </h2>
+          </div>
+
+          <div class="max-w-3xl mx-auto editorial-prose">
+            <p>
+              Dẫu những tín hiệu đổi mới và sức hút từ lễ hội đang tạo luồng sinh khí tích cực, câu chuyện gìn giữ và phát triển nghề đèn lồng ở Hội An vẫn còn nhiều bài toán thực tế cần lời giải dài hơi. Ông Quảng Văn Quý thẳng thắn chỉ ra những khó khăn hiện hữu đó là vùng nguyên liệu tre trước đây ở Hội An thu hẹp dần do quá trình đô thị hóa. Bên cạnh đó, lực lượng lao động trẻ tham gia một số khâu thủ công còn thiếu, phải chia sẻ công việc sang các vùng ven. Đồng thời, những kỹ thuật chế tác đòi hỏi tay nghề cao, công phu như đèn lục giác, đèn kéo quân đang có nguy cơ mai một nếu thiếu lớp kế cận.
+            </p>
+
+            <p>
+              Từ thực tế sản xuất, nghệ nhân Huỳnh Văn Trung cũng bày tỏ mong muốn có thêm nhiều hoạt động giới thiệu, lan tỏa giá trị nghề truyền thống đến thế hệ trẻ, để trong số đông người trẻ hiểu và yêu di sản, sẽ có thêm những bạn trẻ gắn bó, tiếp nối nghề cha ông. Còn nghệ nhân Huỳnh Văn Ba, ở tuổi ngoài chín mươi, vẫn gửi gắm niềm tin vào sự bền bỉ của người làm nghề và mong muốn con cháu chọn được con đường vững vàng, biết trân trọng giá trị lao động thủ công.
+            </p>
+
+            <p>
+              Về phía chính quyền cơ sở và ngành văn hóa, công tác chuẩn bị cho Lễ hội Đèn lồng Quốc tế Hội An 2026 không chỉ là tổ chức sự kiện mà còn gắn với chỉnh trang không gian đô thị di sản. Ông Nguyễn Tấn Cường, Chủ tịch UBND phường Hội An cho biết, phường Hội An phối hợp với Sở Văn hóa, Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An triển khai các nhiệm vụ được giao, tập trung chỉnh trang hệ thống đèn lồng trong phố cổ, điều chỉnh các cụm đèn, thay thế đèn cũ và bổ sung trang trí ở những khu vực trọng điểm diễn ra lễ hội. Song song đó, Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An cũng đẩy mạnh sưu tầm, tư liệu hóa quy trình kỹ thuật, tri thức dân gian và lịch sử nghề làm đèn lồng để xây dựng hồ sơ đề nghị công nhận Di sản văn hóa phi vật thể quốc gia.
+            </p>
+
+            <p>
+              Khi chiếc đèn lồng Hội An được các nghệ nhân thực hiện cú chạm để “up date” đã khỏi những khuôn mẫu cũ, vượt qua giới hạn của một món đồ trang trí thuần túy để trở thành tác phẩm sáng tạo. Không chỉ vậy, chiếc đèn lồng đã trở thành chiếc cầu nối giao lưu văn hóa quốc tế và gắn với bảo tồn di sản. Ánh sáng chiếc đèn lồng không chỉ soi rọi những mái ngói rêu phong bên sông Hoài mà còn loang xa ra các châu lục. Đó còn là ánh sáng của một nghề thủ công đang tự làm mới mình để đi xa hơn, bền vững hơn cùng nhịp thở của thời đại.
+            </p>
+          </div>
+        </div>
+
+        <!-- Closing Full-Bleed Video Banner -->
+        <div class="w-full overflow-hidden bg-[#9B0E0E]">
+          <video
+            src="/assets/aistudio/long_den__1920_x_500_px__75e7b2cb.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            aria-label="Banner kết bài Đèn lồng Phố Hội"
+            class="w-full h-auto block object-cover"
+          ></video>
+        </div>
+      </article>
+    </main>
+
+    <!-- Editorial Image Zoom Lightbox -->
+    <div
+      id="image-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-label="Xem ảnh phóng to"
+      class="lightbox-overlay fixed inset-0 z-[100] bg-[#120D0A]/92 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8"
+    >
+      <button
+        id="lightbox-close"
+        type="button"
+        aria-label="Đóng ảnh phóng to"
+        class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 px-4 py-2 text-sm font-serif text-[#FFF6DF] bg-[#1E1712]/90 border border-[#F5CE80]/30 hover:border-[#F5C242] hover:text-[#FFD464] rounded transition-colors whitespace-nowrap"
+      >
+        Đóng
+      </button>
+
+      <button
+        id="lightbox-prev"
+        type="button"
+        aria-label="Ảnh trước"
+        class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 flex items-center justify-center rounded-full bg-[#1E1712]/85 border border-[#F5CE80]/25 text-[#FFF6DF] hover:border-[#F5C242] hover:text-[#FFD464] transition-colors"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+
+      <button
+        id="lightbox-next"
+        type="button"
+        aria-label="Ảnh tiếp theo"
+        class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 flex items-center justify-center rounded-full bg-[#1E1712]/85 border border-[#F5CE80]/25 text-[#FFF6DF] hover:border-[#F5C242] hover:text-[#FFD464] transition-colors"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      <figure class="relative max-w-5xl max-h-full flex flex-col items-center justify-center">
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          referrerpolicy="no-referrer"
+          class="lightbox-img max-w-[92vw] max-h-[80vh] w-auto h-auto object-contain rounded border border-[#F5CE80]/25 shadow-2xl"
+        />
+        <figcaption
+          id="lightbox-caption"
+          class="mt-4 max-w-2xl text-center text-xs sm:text-sm font-serif italic text-[#E7DCC7] px-4"
+        ></figcaption>
+      </figure>
+    </div>
+
+    <!-- ================================================================ -->
+    <!-- VANILLA JAVASCRIPT (STRICTLY WRAPPED IN DOMContentLoaded)        -->
+    <!-- ================================================================ -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        document.documentElement.classList.add('js-ready');
+
+        /* -------------------------------------------------------------- */
+        /* 1. Glowing Title & Cover Lantern Spotlight Interaction         */
+        /* -------------------------------------------------------------- */
+        const body = document.body;
+        const coverStage = document.getElementById('bia-tap-chi');
+        const coverSpotlight = document.getElementById('cover-spotlight');
+
+        function toggleLanternGlow() {
+          const currentlyLit = body.classList.contains('lanterns-lit');
+          body.classList.toggle('lanterns-lit', !currentlyLit);
+        }
+
+        if (coverStage) {
+          coverStage.addEventListener('click', toggleLanternGlow);
+        }
+
+        if (coverStage && coverSpotlight) {
+          coverStage.addEventListener('mousemove', function (event) {
+            const rect = coverStage.getBoundingClientRect();
+            const xPct = ((event.clientX - rect.left) / rect.width) * 100;
+            const yPct = ((event.clientY - rect.top) / rect.height) * 100;
+            coverSpotlight.style.setProperty('--spot-x', xPct.toFixed(1) + '%');
+            coverSpotlight.style.setProperty('--spot-y', yPct.toFixed(1) + '%');
+          });
+        }
+
+        /* -------------------------------------------------------------- */
+        /* 2. Reading Progress Bar & Active Chapter Scrollspy             */
+        /* -------------------------------------------------------------- */
+        const progressBar = document.getElementById('reading-progress');
+        const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+        const chapterIds = ['chuong-1', 'chuong-2', 'chuong-3', 'chuong-4', 'chuong-5'];
+        const chapterEls = chapterIds
+          .map(function (id) {
+            return document.getElementById(id);
+          })
+          .filter(Boolean);
+
+        function updateScrollProgress() {
+          const scrollTop = window.scrollY || document.documentElement.scrollTop;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+          if (progressBar) {
+            progressBar.style.width = pct.toFixed(2) + '%';
+          }
+        }
+
+        window.addEventListener('scroll', updateScrollProgress, { passive: true });
+        updateScrollProgress();
+
+        if ('IntersectionObserver' in window) {
+          const sectionObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  const activeHref = '#' + entry.target.id;
+                  navLinks.forEach(function (link) {
+                    link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
+                  });
+                }
+              });
+            },
+            { rootMargin: '-25% 0px -60% 0px', threshold: 0 }
+          );
+
+          chapterEls.forEach(function (el) {
+            sectionObserver.observe(el);
+          });
+
+          const revealEls = document.querySelectorAll('.reveal-block');
+          const revealObserver = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { rootMargin: '0px 0px -10% 0px', threshold: 0.05 }
+          );
+
+          revealEls.forEach(function (el) {
+            revealObserver.observe(el);
+          });
+        } else {
+          document.querySelectorAll('.reveal-block').forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        }
+
+        /* -------------------------------------------------------------- */
+        /* 3. Interactive Hoi An Lantern Frame & Silhouette Explorer      */
+        /* -------------------------------------------------------------- */
+        const shapeData = {
+          toi: {
+            label: 'Dáng củ tỏi',
+            title: 'Dáng củ tỏi — Phom dáng được ưa chuộng bậc nhất',
+            desc: 'Theo nghệ nhân Huỳnh Văn Trung, dáng củ tỏi cùng dáng tròn được du khách chọn nhiều nhất. Khung nan xếp theo chiều dọc giúp khi gấp gọn đẩy dài ra gọn gàng, bung lên vẫn giữ trọn nét gù tròn tinh tế nơi đầu đèn.',
+            silkPath: 'M138 72 C82 92 66 154 78 214 C90 264 128 286 140 294 L180 294 C192 286 230 264 242 214 C254 154 238 92 182 72 Z',
+            ribs: [
+              'M138 72 C82 92 66 154 78 214 C90 264 128 286 140 294',
+              'M145 72 C108 98 98 158 106 214 C114 260 138 282 146 294',
+              'M153 72 C134 102 130 160 134 214 C138 258 148 280 153 294',
+              'M167 72 C186 102 190 160 186 214 C182 258 172 280 167 294',
+              'M175 72 C212 98 222 158 214 214 C206 260 182 282 174 294',
+              'M182 72 C238 92 254 154 242 214 C230 264 192 286 180 294',
+            ],
+          },
+          tron: {
+            label: 'Dáng tròn',
+            title: 'Dáng tròn — Vẻ đầy đặn ấm áp bên hiên nhà cổ',
+            desc: 'Phom cầu tròn cân đối, bề mặt vải căng mịn không nhăn không chùng, thích hợp cho những bức vẽ tay phong cảnh đồng quê, cây cầu hay con vật gắn với ký ức quê hương.',
+            silkPath: 'M138 72 C62 84 52 276 140 294 L180 294 C268 276 258 84 182 72 Z',
+            ribs: [
+              'M138 72 C62 84 52 276 140 294',
+              'M145 72 C95 88 90 274 146 294',
+              'M153 72 C128 94 126 272 153 294',
+              'M167 72 C192 94 194 272 167 294',
+              'M175 72 C225 88 230 274 174 294',
+              'M182 72 C258 84 268 276 180 294',
+            ],
+          },
+          lucgiac: {
+            label: 'Đèn lục giác',
+            title: 'Đèn lục giác — Kỹ thuật cổ công phu cần giữ gìn',
+            desc: 'Ông Quảng Văn Quý cảnh báo những dáng đèn đòi hỏi tay nghề cao như đèn lục giác đang có nguy cơ mai một nếu thiếu lớp thợ trẻ kế cận và sự tư liệu hóa kịp thời.',
+            silkPath: 'M138 72 L78 138 L78 236 L140 294 L180 294 L242 236 L242 138 L182 72 Z',
+            ribs: [
+              'M138 72 L78 138 L78 236 L140 294',
+              'M145 72 L106 138 L106 236 L146 294',
+              'M153 72 L134 138 L134 236 L153 294',
+              'M167 72 L186 138 L186 236 L167 294',
+              'M175 72 L214 138 L214 236 L174 294',
+              'M182 72 L242 138 L242 236 L180 294',
+            ],
+          },
+          keoquan: {
+            label: 'Đèn kéo quân',
+            title: 'Đèn kéo quân — Di sản chuyển động của ánh sáng dân gian',
+            desc: 'Đòi hỏi sự tinh xảo trong cân bằng trục xoay nhiệt và khung nan nhiều tầng; nằm trong nhóm kỹ thuật cổ đang được Trung tâm Bảo tồn Di sản ghi chép cho hồ sơ quốc gia.',
+            silkPath: 'M138 72 L96 104 L88 262 L140 294 L180 294 L232 262 L224 104 L182 72 Z',
+            ribs: [
+              'M138 72 L96 104 L88 262 L140 294',
+              'M145 72 L120 104 L114 262 L146 294',
+              'M153 72 L142 104 L140 262 L153 294',
+              'M167 72 L178 104 L180 262 L167 294',
+              'M175 72 L200 104 L206 262 L174 294',
+              'M182 72 L224 104 L232 262 L180 294',
+            ],
+          },
+        };
+
+        const silkPalettes = {
+          vermilion: {
+            core: '#FFE89E',
+            mid: '#C93B1E',
+            edge: '#6E190A',
+            aura: 'radial-gradient(circle, rgba(185, 56, 30, 0.54) 0%, rgba(229, 160, 29, 0.22) 48%, transparent 74%)',
+          },
+          ochre: {
+            core: '#FFF8D6',
+            mid: '#E5A01D',
+            edge: '#8C4E08',
+            aura: 'radial-gradient(circle, rgba(245, 194, 66, 0.56) 0%, rgba(229, 130, 20, 0.22) 48%, transparent 74%)',
+          },
+          cerulean: {
+            core: '#D7F5FF',
+            mid: '#016194',
+            edge: '#012E48',
+            aura: 'radial-gradient(circle, rgba(1, 130, 195, 0.52) 0%, rgba(1, 97, 148, 0.22) 48%, transparent 74%)',
+          },
+          jade: {
+            core: '#D6FFF0',
+            mid: '#1B7A68',
+            edge: '#0B3D33',
+            aura: 'radial-gradient(circle, rgba(27, 155, 130, 0.52) 0%, rgba(27, 122, 104, 0.22) 48%, transparent 74%)',
+          },
+        };
+
+        let activeShape = 'toi';
+        let isFolded = false;
+        let isBareFrame = false;
+
+        const ribsGroup = document.getElementById('lantern-ribs-group');
+        const silkBody = document.getElementById('lantern-silk-body');
+        const diagramAura = document.getElementById('diagram-glow-aura');
+        const diagramCaption = document.getElementById('diagram-status-caption');
+        const shapeNoteTitle = document.getElementById('shape-note-title');
+        const shapeNoteDesc = document.getElementById('shape-note-desc');
+        const btnToggleFold = document.getElementById('btn-toggle-fold');
+        const btnToggleBare = document.getElementById('btn-toggle-bare');
+        const shapeBtns = Array.from(document.querySelectorAll('.shape-btn'));
+        const silkBtns = Array.from(document.querySelectorAll('.silk-btn'));
+        const ribIds = ['rib-outer-l', 'rib-mid-l', 'rib-inner-l', 'rib-inner-r', 'rib-mid-r', 'rib-outer-r'];
+
+        function updateDiagramCaption() {
+          if (!diagramCaption) return;
+          const shapeName = shapeData[activeShape].label;
+          const foldText = isFolded ? 'Gấp xếp theo chiều dọc' : 'Bung hoàn chỉnh';
+          const coverText = isBareFrame ? 'Khung tre mộc (chưa khoác lụa)' : 'Áo lụa thắp đèn';
+          diagramCaption.textContent = shapeName + ' · ' + foldText + ' · ' + coverText;
+        }
+
+        function applyShape(shapeKey) {
+          const data = shapeData[shapeKey];
+          if (!data) return;
+          activeShape = shapeKey;
+          if (silkBody) silkBody.setAttribute('d', data.silkPath);
+          ribIds.forEach(function (id, index) {
+            const el = document.getElementById(id);
+            if (el && data.ribs[index]) {
+              el.setAttribute('d', data.ribs[index]);
+            }
+          });
+          if (shapeNoteTitle) shapeNoteTitle.textContent = data.title;
+          if (shapeNoteDesc) shapeNoteDesc.textContent = data.desc;
+
+          shapeBtns.forEach(function (btn) {
+            const selected = btn.dataset.shape === shapeKey;
+            btn.classList.toggle('bg-[#F5C242]', selected);
+            btn.classList.toggle('text-[#17120E]', selected);
+            btn.classList.toggle('font-medium', selected);
+            btn.classList.toggle('border-[#F5C242]', selected);
+            btn.classList.toggle('bg-transparent', !selected);
+            btn.classList.toggle('text-[#EFE5D1]', !selected);
+            btn.classList.toggle('border-[#F5CE80]/25', !selected);
+          });
+
+          updateDiagramCaption();
+        }
+
+        shapeBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            applyShape(btn.dataset.shape);
+          });
+        });
+
+        if (btnToggleFold && ribsGroup) {
+          btnToggleFold.addEventListener('click', function () {
+            isFolded = !isFolded;
+            ribsGroup.classList.toggle('lantern-ribs-folded', isFolded);
+            btnToggleFold.setAttribute('aria-pressed', String(isFolded));
+            btnToggleFold.textContent = isFolded ? 'Bung phom đèn' : 'Gấp xếp dọc';
+            btnToggleFold.classList.toggle('bg-[#F5C242]/20', isFolded);
+            btnToggleFold.classList.toggle('border-[#F5C242]', isFolded);
+            updateDiagramCaption();
+          });
+        }
+
+        if (btnToggleBare && silkBody) {
+          btnToggleBare.addEventListener('click', function () {
+            isBareFrame = !isBareFrame;
+            silkBody.style.opacity = isBareFrame ? '0' : '0.92';
+            if (diagramAura) {
+              diagramAura.style.opacity = isBareFrame ? '0.18' : '1';
+            }
+            btnToggleBare.setAttribute('aria-pressed', String(isBareFrame));
+            btnToggleBare.textContent = isBareFrame ? 'Khoác áo lụa thắp đèn' : 'Xem khung tre mộc';
+            btnToggleBare.classList.toggle('bg-[#F5C242]/20', isBareFrame);
+            btnToggleBare.classList.toggle('border-[#F5C242]', isBareFrame);
+            updateDiagramCaption();
+          });
+        }
+
+        silkBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const key = btn.dataset.silk;
+            const palette = silkPalettes[key];
+            if (!palette) return;
+
+            const stopCore = document.getElementById('grad-stop-core');
+            const stopMid = document.getElementById('grad-stop-mid');
+            const stopEdge = document.getElementById('grad-stop-edge');
+            if (stopCore) stopCore.setAttribute('stop-color', palette.core);
+            if (stopMid) stopMid.setAttribute('stop-color', palette.mid);
+            if (stopEdge) stopEdge.setAttribute('stop-color', palette.edge);
+            if (diagramAura) diagramAura.style.background = palette.aura;
+
+            if (isBareFrame && btnToggleBare) {
+              btnToggleBare.click();
+            }
+
+            silkBtns.forEach(function (item) {
+              const active = item.dataset.silk === key;
+              item.classList.toggle('border-[#F5C242]', active);
+              item.classList.toggle('border-transparent', !active);
+            });
+          });
+        });
+
+        /* -------------------------------------------------------------- */
+        /* 4. Interactive Indigenous Material Swatch Explorer             */
+        /* -------------------------------------------------------------- */
+        const materials = {
+          xoai: {
+            origin: 'Chất liệu sinh học bền vững',
+            title: 'Da vỏ xoài thực vật',
+            light: 'Hiệu ứng ánh sáng: Ấm trầm, ánh hổ phách xuyên thớ hữu cơ',
+            story:
+              'Chất liệu thực vật mở rộng giới hạn khỏi lụa truyền thống, mang thông điệp môi trường và vòng đời bền vững vào tác phẩm đèn lồng đương đại của Hội An.',
+            space: 'Triển lãm Đình Hội An & HAILAF 2026',
+            tone: 'Vàng mật · Nâu hổ phách',
+            bg: 'radial-gradient(circle at 50% 45%, #E8A735 0%, #9B5218 65%, #4A230B 100%)',
+          },
+          coi: {
+            origin: 'Làng nghề truyền thống Kim Bồng',
+            title: 'Chiếu cói Kim Bồng',
+            light: 'Hiệu ứng ánh sáng: Khe sáng đan sợi mộc mạc, tạo bóng lưới ấm',
+            story:
+              'Kết nối tinh hoa làng chiếu cói Kim Bồng với nghệ thuật chiếu sáng, giữ trọn hương đồng cỏ nội trong một cấu trúc tạo hình đương đại.',
+            space: 'Tác phẩm giao thoa làng nghề bản địa',
+            tone: 'Vàng rơm · Sắc cói mộc',
+            bg: 'radial-gradient(circle at 50% 45%, #D9BE79 0%, #8E743B 65%, #473818 100%)',
+          },
+          xaxi: {
+            origin: 'Mộc nghệ Kim Bồng · Phố Hội',
+            title: 'Gỗ xá xị Kim Bồng',
+            light: 'Hiệu ứng ánh sáng: Hắt sáng qua vân gỗ tự nhiên tỏa hương thơm',
+            story:
+              'Đưa chất liệu gỗ xá xị thơm ấm vào kết cấu chân đế và khung tạo tác, mang đến trải nghiệm đa giác quan cả thị giác lẫn khứu giác dưới mái đình cổ.',
+            space: 'Không gian “Nét mộc nét thanh” · Đình Hội An',
+            tone: 'Nâu đỏ gỗ · Ánh đồng cổ',
+            bg: 'radial-gradient(circle at 50% 45%, #B86535 0%, #6D3219 65%, #30140A 100%)',
+          },
+          dua: {
+            origin: 'Rừng dừa nước Cẩm Thanh',
+            title: 'Giấy dừa Cẩm Thanh',
+            light: 'Hiệu ứng ánh sáng: Mềm dịu, nổi rõ xơ dừa thủ công tinh tế',
+            story:
+              'Giấy thủ công làm từ dừa Cẩm Thanh tạo nên lớp vỏ xuyên sáng thanh nhã, tôn vinh hệ sinh thái bản địa và tư duy tái tạo của lớp nghệ nhân trẻ.',
+            space: 'Dòng đèn nghệ thuật & triển lãm môi trường',
+            tone: 'Trắng ngà · Vàng kem cổ',
+            bg: 'radial-gradient(circle at 50% 45%, #E8DFC8 0%, #9E8F72 65%, #4E4535 100%)',
+          },
+          yaly: {
+            origin: 'Thời trang may đo Hội An · Yaly Couture',
+            title: 'Sắc lụa Yaly Couture',
+            light: 'Hiệu ứng ánh sáng: Xuyên thấu mềm mại theo phom phồng – rủ',
+            story:
+              'Bảng màu cam, vàng, xanh, tím cùng độ xuyên sáng của đèn lồng truyền cảm hứng cho trang phục dự tiệc và ứng dụng Á Đông chinh phục khách châu Âu, Mỹ, Úc, Hàn Quốc, Ấn Độ.',
+            space: 'Đối thoại đèn lồng & thời trang ứng dụng',
+            tone: 'Cam · Vàng · Xanh · Tím',
+            bg: 'radial-gradient(circle at 35% 40%, #E5A01D 0%, #B9381E 40%, #6D3B5E 75%, #01476D 100%)',
+          },
+        };
+
+        const matBtns = Array.from(document.querySelectorAll('.mat-btn'));
+        const matPreview = document.getElementById('mat-preview-canvas');
+        const matOrigin = document.getElementById('mat-origin-label');
+        const matTitle = document.getElementById('mat-swatch-title');
+        const matLight = document.getElementById('mat-light-note');
+        const matStory = document.getElementById('mat-detail-story');
+        const matSpace = document.getElementById('mat-detail-space');
+        const matTone = document.getElementById('mat-detail-tone');
+
+        matBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const key = btn.dataset.material;
+            const info = materials[key];
+            if (!info) return;
+
+            if (matPreview) matPreview.style.background = info.bg;
+            if (matOrigin) matOrigin.textContent = info.origin;
+            if (matTitle) matTitle.textContent = info.title;
+            if (matLight) matLight.textContent = info.light;
+            if (matStory) matStory.textContent = info.story;
+            if (matSpace) matSpace.textContent = info.space;
+            if (matTone) matTone.textContent = info.tone;
+
+            matBtns.forEach(function (item) {
+              const selected = item.dataset.material === key;
+              item.classList.toggle('bg-vermilion', selected);
+              item.classList.toggle('border-vermilion', selected);
+              item.classList.toggle('text-[#FFF6DF]', selected);
+              item.classList.toggle('bg-parchment-deep/60', !selected);
+              item.classList.toggle('border-[#68482A]/30', !selected);
+              item.classList.toggle('text-ink', !selected);
+            });
+          });
+        });
+
+        /* -------------------------------------------------------------- */
+        /* 5. Interactive Diptych Switcher: "Nét mộc" & "Nét thanh"       */
+        /* -------------------------------------------------------------- */
+        const diptychBtns = Array.from(document.querySelectorAll('.diptych-btn'));
+        const panelMoc = document.getElementById('panel-moc');
+        const panelThanh = document.getElementById('panel-thanh');
+
+        diptychBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const mode = btn.dataset.diptych;
+            diptychBtns.forEach(function (item) {
+              const active = item.dataset.diptych === mode;
+              item.classList.toggle('bg-[#F5C242]', active);
+              item.classList.toggle('text-[#17120E]', active);
+              item.classList.toggle('font-medium', active);
+              item.classList.toggle('text-[#E4DAC7]', !active);
+            });
+
+            if (panelMoc && panelThanh) {
+              if (mode === 'moc') {
+                panelMoc.style.opacity = '1';
+                panelThanh.style.opacity = '0.32';
+              } else if (mode === 'thanh') {
+                panelMoc.style.opacity = '0.32';
+                panelThanh.style.opacity = '1';
+              } else {
+                panelMoc.style.opacity = '1';
+                panelThanh.style.opacity = '1';
+              }
+            }
+          });
+        });
+
+        /* -------------------------------------------------------------- */
+        /* 6. Back-to-top Smooth Action                                   */
+        /* -------------------------------------------------------------- */
+        const backToTopBtn = document.getElementById('back-to-top-btn');
+        if (backToTopBtn) {
+          backToTopBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+        /* -------------------------------------------------------------- */
+        /* 7. Click-to-Zoom Editorial Image Lightbox                      */
+        /* -------------------------------------------------------------- */
+        const zoomImages = Array.from(document.querySelectorAll('main img:not(#cover-artwork)'));
+        const lightbox = document.getElementById('image-lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxClose = document.getElementById('lightbox-close');
+        const lightboxPrev = document.getElementById('lightbox-prev');
+        const lightboxNext = document.getElementById('lightbox-next');
+        let currentLightboxIndex = -1;
+
+        function renderLightboxImage(index) {
+          if (!zoomImages.length || !lightboxImg) return;
+          currentLightboxIndex = (index + zoomImages.length) % zoomImages.length;
+          const target = zoomImages[currentLightboxIndex];
+          lightboxImg.src = target.currentSrc || target.src;
+          lightboxImg.alt = target.alt || '';
+          if (lightboxCaption) {
+            lightboxCaption.textContent = target.alt || '';
+          }
+        }
+
+        function openLightbox(index) {
+          if (!lightbox) return;
+          renderLightboxImage(index);
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+          if (!lightbox) return;
+          lightbox.classList.remove('is-open');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+        }
+
+        zoomImages.forEach(function (img, idx) {
+          img.setAttribute('tabindex', '0');
+          img.setAttribute('title', 'Nhấn để phóng to ảnh');
+          img.addEventListener('click', function () {
+            openLightbox(idx);
+          });
+          img.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              openLightbox(idx);
+            }
+          });
+        });
+
+        if (lightboxClose) {
+          lightboxClose.addEventListener('click', closeLightbox);
+        }
+
+        if (lightboxPrev) {
+          lightboxPrev.addEventListener('click', function (event) {
+            event.stopPropagation();
+            renderLightboxImage(currentLightboxIndex - 1);
+          });
+        }
+
+        if (lightboxNext) {
+          lightboxNext.addEventListener('click', function (event) {
+            event.stopPropagation();
+            renderLightboxImage(currentLightboxIndex + 1);
+          });
+        }
+
+        if (lightbox) {
+          lightbox.addEventListener('click', function (event) {
+            if (event.target === lightbox) {
+              closeLightbox();
+            }
+          });
+        }
+
+        document.addEventListener('keydown', function (event) {
+          if (!lightbox || !lightbox.classList.contains('is-open')) return;
+          if (event.key === 'Escape') {
+            closeLightbox();
+          } else if (event.key === 'ArrowLeft') {
+            renderLightboxImage(currentLightboxIndex - 1);
+          } else if (event.key === 'ArrowRight') {
+            renderLightboxImage(currentLightboxIndex + 1);
+          }
+        });
+
+        /* -------------------------------------------------------------- */
+        /* 8. Archival Quantitative Strip Count-Up Animation              */
+        /* -------------------------------------------------------------- */
+        const statsStrip = document.getElementById('archival-stats');
+        const prefersReducedMotion =
+          window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (statsStrip && !prefersReducedMotion) {
+          const statCounters = Array.from(statsStrip.querySelectorAll('[data-counter-type]'));
+          let hasAnimatedStats = false;
+
+          function runStatsAnimation() {
+            if (hasAnimatedStats) return;
+            hasAnimatedStats = true;
+
+            statCounters.forEach(function (el) {
+              const type = el.dataset.counterType;
+              const duration = parseInt(el.dataset.duration || '1400', 10);
+              const startTime = performance.now();
+
+              function step(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+
+                if (type === 'number') {
+                  const target = parseInt(el.dataset.target || '0', 10);
+                  el.textContent = String(Math.round(target * eased));
+                } else if (type === 'prefixed-number') {
+                  const prefix = el.dataset.prefix || '';
+                  const target = parseInt(el.dataset.target || '0', 10);
+                  el.textContent = prefix + String(Math.round(target * eased));
+                } else if (type === 'date-range') {
+                  const startDay = parseInt(el.dataset.startDay || '3', 10);
+                  const endDay = parseInt(el.dataset.endDay || '6', 10);
+                  const month = parseInt(el.dataset.month || '12', 10);
+                  const d1 = Math.max(1, Math.round(startDay * eased));
+                  const d2 = Math.max(1, Math.round(endDay * eased));
+                  const m = Math.max(1, Math.round(month * eased));
+                  el.textContent = d1 + '-' + d2 + '/' + m;
+                }
+
+                if (progress < 1) {
+                  requestAnimationFrame(step);
+                } else if (type === 'number') {
+                  el.textContent = el.dataset.target || '';
+                } else if (type === 'prefixed-number') {
+                  el.textContent = (el.dataset.prefix || '') + (el.dataset.target || '');
+                } else if (type === 'date-range') {
+                  el.textContent =
+                    (el.dataset.startDay || '3') +
+                    '-' +
+                    (el.dataset.endDay || '6') +
+                    '/' +
+                    (el.dataset.month || '12');
+                }
+              }
+
+              requestAnimationFrame(step);
+            });
+          }
+
+          if ('IntersectionObserver' in window) {
+            const statsObserver = new IntersectionObserver(
+              function (entries) {
+                entries.forEach(function (entry) {
+                  if (entry.isIntersecting) {
+                    runStatsAnimation();
+                    statsObserver.disconnect();
+                  }
+                });
+              },
+              { threshold: 0.25 }
+            );
+            statsObserver.observe(statsStrip);
+          } else {
+            runStatsAnimation();
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

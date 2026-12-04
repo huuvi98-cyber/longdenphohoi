@@ -1,0 +1,6 @@
+{
+  "name": "Đèn lồng Phố Hội: Từ ký ức thương cảng đến đối thoại đương đại",
+  "description": "Bài E-Magazine đặc biệt về hành trình di sản trăm năm của đèn lồng Hội An và bước chuyển mình đương đại trước thềm Lễ hội Đèn lồng Quốc tế Hội An lần thứ nhất (HAILAF 2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
