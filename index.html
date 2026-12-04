@@ -102,18 +102,28 @@
       .cover-stage {
         position: relative;
         width: 100%;
+        aspect-ratio: 1019 / 756;
         background: linear-gradient(135deg, #01476d 0%, #17120e 52%, #7a2312 100%);
       }
 
-      .cover-photo {
-        transition:
-          filter 0.7s var(--ease-editorial),
-          transform 1.1s var(--ease-editorial);
-        filter: brightness(0.92) contrast(1.04) saturate(1.05);
+      .cover-video {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: left center;
       }
 
-      body.lanterns-lit .cover-photo {
-        filter: brightness(1.06) contrast(1.07) saturate(1.16);
+      @media (min-width: 1025px) {
+        .cover-stage {
+          aspect-ratio: auto;
+        }
+
+        .cover-video {
+          height: auto;
+          object-fit: contain;
+          object-position: center center;
+        }
       }
 
       /* Warm lantern light beam positioned over the cover artwork's title panels */
@@ -121,22 +131,33 @@
         position: absolute;
         inset: 0;
         pointer-events: none;
-        background:
-          radial-gradient(
-            ellipse 34% 38% at 32% 45%,
-            rgba(255, 218, 108, 0.32) 0%,
-            rgba(245, 166, 35, 0.12) 44%,
-            transparent 75%
-          ),
-          radial-gradient(
-            ellipse 24% 64% at 88% 52%,
-            rgba(255, 186, 73, 0.24) 0%,
-            rgba(185, 56, 30, 0.1) 48%,
-            transparent 76%
-          );
+        background: radial-gradient(
+          ellipse 56% 46% at 50% 48%,
+          rgba(255, 218, 108, 0.3) 0%,
+          rgba(245, 166, 35, 0.12) 46%,
+          transparent 76%
+        );
         mix-blend-mode: screen;
         opacity: 0.4;
         transition: opacity 0.6s var(--ease-editorial);
+      }
+
+      @media (min-width: 1025px) {
+        .cover-title-aura {
+          background:
+            radial-gradient(
+              ellipse 34% 38% at 32% 45%,
+              rgba(255, 218, 108, 0.32) 0%,
+              rgba(245, 166, 35, 0.12) 44%,
+              transparent 75%
+            ),
+            radial-gradient(
+              ellipse 24% 64% at 88% 52%,
+              rgba(255, 186, 73, 0.24) 0%,
+              rgba(185, 56, 30, 0.1) 48%,
+              transparent 76%
+            );
+        }
       }
 
       body.lanterns-lit .cover-title-aura {
@@ -608,7 +629,7 @@
           playsinline
           preload="auto"
           aria-label="Bìa động E-Magazine Đèn lồng Phố Hội: Từ ký ức thương cảng đến đối thoại đương đại"
-          class="block w-full h-auto select-none"
+          class="cover-video select-none"
         ></video>
 
         <!-- Optical warm glow layered over the cover's printed title & silk lanterns -->
